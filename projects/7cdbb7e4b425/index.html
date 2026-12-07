@@ -1,0 +1,604 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>嘉宝莉艺术漆 × 城市好墙计划｜2027 创意内容整合营销提案</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&amp;family=Noto+Sans+SC:wght@300;400;500;600;700&amp;family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f6f1e7;
+    --paper-2:#efe7d6;
+    --ink:#1c1611;
+    --ink-2:#3a322a;
+    --ink-3:#7a6f5f;
+    --line:#d9cdb6;
+    --accent:#a8341f;
+    --accent-2:#d97847;
+    --gold:#bf8f4d;
+    --soft:#fbf7ee;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--paper);color:var(--ink);font-family:'Noto Sans SC','Inter',-apple-system,sans-serif;line-height:1.7;scroll-behavior:smooth;overflow-x:hidden}
+  ::selection{background:var(--accent);color:#fff}
+
+  .en{font-family:'Cormorant Garamond','Inter',serif;letter-spacing:2px}
+  .serif{font-family:'Noto Serif SC',serif}
+
+  /* ============ HERO ============ */
+  .hero{min-height:96vh;padding:120px 8vw 60px;position:relative;display:flex;flex-direction:column;justify-content:flex-end;background:
+    radial-gradient(circle at 90% 10%, rgba(168,52,31,.08), transparent 60%),
+    radial-gradient(circle at 10% 90%, rgba(191,143,77,.1), transparent 60%),
+    var(--paper);
+    overflow:hidden;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background-image:linear-gradient(rgba(28,22,17,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(28,22,17,.04) 1px,transparent 1px);
+    background-size:80px 80px;
+    mask-image:radial-gradient(ellipse at center, black 30%, transparent 80%);
+    pointer-events:none;
+  }
+  .top-bar{position:absolute;top:32px;left:8vw;right:8vw;display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:4px;color:var(--ink-3)}
+  .top-bar .brand{color:var(--ink);letter-spacing:8px;font-weight:700}
+  .hero-eyebrow{display:flex;align-items:center;gap:14px;color:var(--accent);font-size:13px;letter-spacing:5px;margin-bottom:32px;font-weight:600}
+  .hero-eyebrow::before{content:"";width:50px;height:1px;background:var(--accent)}
+  .hero-cn{font-family:'Noto Serif SC',serif;font-weight:900;font-size:clamp(34px,4.4vw,72px);line-height:1.22;color:var(--ink);margin-bottom:20px;letter-spacing:0;white-space:nowrap}
+  @media(max-width:600px){.hero-cn{white-space:normal;font-size:30px}}
+  .hero-cn em{font-style:normal;color:var(--accent);position:relative;background:linear-gradient(180deg,transparent 65%,rgba(168,52,31,.18) 65%);padding:0 4px}
+  .hero-en{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(20px,2.4vw,32px);color:var(--ink-2);font-weight:400;letter-spacing:2px;margin-bottom:36px}
+  .hero-tagline{font-size:17px;color:var(--ink-2);max-width:760px;line-height:1.95;margin-bottom:60px}
+  .hero-tagline strong{color:var(--accent);font-weight:600}
+
+  .hero-meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:32px;padding-top:32px;border-top:1px solid var(--line)}
+  .meta-item .label{font-family:'Cormorant Garamond',serif;font-size:11px;letter-spacing:4px;color:var(--ink-3);margin-bottom:8px;text-transform:uppercase}
+  .meta-item .value{font-family:'Noto Serif SC',serif;font-size:20px;font-weight:700;color:var(--ink)}
+  .meta-item .sub{font-size:12px;color:var(--ink-3);margin-top:4px}
+
+  /* ============ Section 通用 ============ */
+  section{padding:110px 8vw;position:relative}
+  .section-head{margin-bottom:56px;display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:20px}
+  .section-head .left{flex:1;min-width:300px}
+  .section-num{font-family:'Cormorant Garamond',serif;font-size:14px;letter-spacing:5px;color:var(--accent);font-weight:600;margin-bottom:14px;display:flex;align-items:center;gap:14px}
+  .section-num::after{content:"";flex:1;height:1px;background:var(--line);max-width:80px}
+  h2.title{font-family:'Noto Serif SC',serif;font-size:clamp(32px,4vw,52px);font-weight:700;line-height:1.2;color:var(--ink);letter-spacing:-1px}
+  h2.title em{font-style:normal;color:var(--accent)}
+  .section-head .desc{flex:1;min-width:260px;font-size:14px;color:var(--ink-3);line-height:1.9;max-width:520px}
+  .en-tag{font-family:'Cormorant Garamond',serif;font-size:11px;letter-spacing:5px;color:var(--ink-3);text-transform:uppercase;margin-bottom:10px}
+
+  /* ============ KPI 大数 ============ */
+  .kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;border:1px solid var(--line);background:var(--soft)}
+  .kpi-cell{padding:36px 32px;border-right:1px solid var(--line);position:relative}
+  .kpi-cell:last-child{border-right:none}
+  .kpi-cell .en{font-size:11px;letter-spacing:4px;color:var(--ink-3);margin-bottom:14px;text-transform:uppercase}
+  .kpi-cell .num{font-family:'Cormorant Garamond',serif;font-size:48px;font-weight:700;color:var(--accent);line-height:1;margin-bottom:10px}
+  .kpi-cell .cn{font-size:13px;color:var(--ink-2);line-height:1.7}
+
+  /* ============ Tab 导航 - Tabs Switching ============ */
+  .tabs{position:sticky;top:0;background:rgba(246,241,231,.96);border-bottom:1px solid var(--line);padding:0 8vw;z-index:50;backdrop-filter:blur(12px)}
+  .tabs-inner{display:flex;gap:0;overflow-x:auto;scrollbar-width:none}
+  .tabs-inner::-webkit-scrollbar{display:none}
+  .tab-btn{
+    background:none;border:none;cursor:pointer;color:var(--ink-3);
+    font-family:'Noto Sans SC',sans-serif;font-size:13px;letter-spacing:2px;
+    white-space:nowrap;padding:22px 24px;
+    border-bottom:2px solid transparent;transition:.3s;font-weight:500;
+    display:flex;align-items:center;gap:8px;position:relative;
+  }
+  .tab-btn .tnum{color:var(--ink-3);font-family:'Cormorant Garamond',serif;font-size:13px;font-weight:700;letter-spacing:1px;transition:.3s}
+  .tab-btn:hover{color:var(--ink)}
+  .tab-btn:hover .tnum{color:var(--accent)}
+  .tab-btn.active{color:var(--ink);border-bottom-color:var(--accent);font-weight:700}
+  .tab-btn.active .tnum{color:var(--accent)}
+  .tab-pane{display:none;animation:fadeIn .4s ease}
+  .tab-pane.active{display:block}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+
+  /* ============ Hotspot Matrix 4 平台 ============ */
+  .platform-row{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:32px}
+  @media(max-width:880px){.platform-row{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:540px){.platform-row{grid-template-columns:1fr}}
+  .pf-card{background:#fff;border:1px solid var(--line);border-radius:6px;padding:26px 24px;transition:.3s}
+  .pf-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(28,22,17,.08);border-color:var(--accent)}
+  .pf-head{display:flex;align-items:center;gap:10px;margin-bottom:16px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+  .pf-icon{width:32px;height:32px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff;font-size:13px}
+  .pf-douyin .pf-icon{background:linear-gradient(135deg,#000,#3a3a3a)}
+  .pf-xhs .pf-icon{background:linear-gradient(135deg,#fe2c55,#ff5e7e)}
+  .pf-weibo .pf-icon{background:linear-gradient(135deg,#e6162d,#ff7a5a)}
+  .pf-kuaishou .pf-icon{background:linear-gradient(135deg,#ff6633,#ffae33)}
+  .pf-name{font-family:'Noto Serif SC',serif;font-size:16px;font-weight:700;color:var(--ink)}
+  .pf-en{font-family:'Cormorant Garamond',serif;font-size:11px;color:var(--ink-3);letter-spacing:2px;margin-left:auto}
+  .pf-list{display:flex;flex-direction:column;gap:12px}
+  .pf-item{font-size:13px;color:var(--ink-2);line-height:1.65;padding-left:14px;position:relative;text-decoration:none;display:block;transition:.25s}
+  .pf-item:hover{transform:translateX(4px)}
+  .pf-item:hover b{color:var(--accent)}
+  .pf-item::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--accent);border-radius:50%}
+  .pf-item b{color:var(--ink);font-weight:600;transition:.25s}
+  .pf-item .heat{color:var(--accent);font-family:'Cormorant Garamond',serif;font-weight:700;margin-left:6px}
+  .pf-item .ext{color:var(--ink-3);font-size:10px;margin-left:4px;opacity:0;transition:.25s}
+  .pf-item:hover .ext{opacity:1}
+  .pf-item .desc{color:var(--ink-3);font-size:12px;display:block;margin-top:2px}
+
+  /* ============ Hotspot 矩阵表 ============ */
+  .matrix{margin:48px 0 0;border:1px solid var(--line);background:#fff;overflow:hidden;border-radius:6px}
+  .mx-row{display:grid;grid-template-columns:1.4fr 1fr 1.5fr 1.6fr;border-bottom:1px solid var(--line)}
+  .mx-row:last-child{border-bottom:none}
+  .mx-head{background:var(--ink);color:var(--paper)}
+  .mx-head .mx-cell{font-family:'Cormorant Garamond',serif;letter-spacing:3px;font-size:12px;font-weight:600;color:var(--paper-2)}
+  .mx-cell{padding:20px 22px;font-size:13px;color:var(--ink-2);border-right:1px solid var(--line);line-height:1.7;display:flex;flex-direction:column;justify-content:center;gap:6px}
+  .mx-cell:last-child{border-right:none}
+  .mx-row:not(.mx-head):hover{background:var(--soft)}
+  .mx-cell b{color:var(--ink);font-weight:600}
+  .mx-tag{display:inline-block;padding:3px 10px;background:var(--paper-2);color:var(--ink-2);font-size:11px;border-radius:3px;letter-spacing:1px;margin-right:6px;font-weight:500}
+  .mx-tag.live{background:var(--accent);color:#fff;animation:livePulse 2.4s infinite}
+  .mx-tag.warn{background:#fef0e6;color:var(--accent);border:1px solid #f5d4ba}
+  .slogan-matrix .mx-row{grid-template-columns:1.05fr 2.55fr 1.2fr}
+  .slogan-matrix .mx-head .mx-cell{font-size:14px;letter-spacing:4px}
+  .slogan-matrix .mx-cell{padding:22px 26px}
+  .slogan-matrix .mx-row:not(.mx-head) .mx-cell:first-child{background:linear-gradient(180deg,#fcf8f0 0%,#f7efe1 100%)}
+  .slogan-matrix .mx-row:not(.mx-head) .mx-cell:first-child b{font-size:17px;color:var(--accent);letter-spacing:.5px}
+  .slogan-matrix .mx-row:not(.mx-head) .mx-cell:nth-child(2){font-family:'Noto Serif SC',serif;font-size:22px;line-height:1.38;color:var(--ink);white-space:nowrap}
+  .slogan-matrix .mx-row:not(.mx-head) .mx-cell:nth-child(3){font-size:14px;color:var(--ink)}
+  .title-kol{font-size:clamp(40px,5vw,64px);line-height:1.12;letter-spacing:-1.3px}
+  @keyframes livePulse{0%,100%{box-shadow:0 0 0 0 rgba(168,52,31,.4)}50%{box-shadow:0 0 0 6px rgba(168,52,31,0)}}
+  @media(max-width:1180px){.slogan-matrix .mx-row{grid-template-columns:1fr 1.8fr 1fr}.slogan-matrix .mx-row:not(.mx-head) .mx-cell:nth-child(2){font-size:18px;white-space:normal}}
+  @media(max-width:880px){
+    .mx-row{grid-template-columns:1fr}
+    .mx-cell{border-right:none;border-bottom:1px dashed var(--line)}
+    .mx-row:not(.mx-head) .mx-cell:last-child{border-bottom:none}
+    .mx-head{display:none}
+  }
+
+  /* ============ Theme card ============ */
+  .theme-card{background:linear-gradient(135deg,var(--ink),#2a221a);color:var(--paper);padding:64px 56px;border-radius:6px;position:relative;overflow:hidden;margin-top:48px}
+  .insight-card{padding:32px 36px;margin-top:24px}
+  .theme-card.insight-card::before{font-size:108px;top:8px;right:20px;color:rgba(191,143,77,.12)}
+  .insight-card h2{font-family:'Noto Serif SC',serif;font-size:18px;line-height:1.4;margin:8px 0 0;white-space:nowrap}
+  .insight-card h2 em{color:var(--gold);font-style:normal}
+  .insight-note{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+  .insight-item{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:12px 14px}
+  .insight-item b{display:block;color:var(--gold);font-size:12px;letter-spacing:1px;margin-bottom:4px}
+  .insight-item span{display:block;font-size:12.5px;line-height:1.7;color:#eadfcb}
+  @media(max-width:980px){.insight-card h2{white-space:normal}.insight-note{grid-template-columns:1fr}}
+
+  .theme-card::before{content:"\201C";position:absolute;top:30px;right:50px;font-family:'Cormorant Garamond',serif;font-size:200px;color:rgba(191,143,77,.18);line-height:1}
+  .theme-card .label{font-family:'Cormorant Garamond',serif;letter-spacing:5px;color:var(--gold);font-size:13px;margin-bottom:18px}
+  .theme-card h3{font-family:'Noto Serif SC',serif;font-size:clamp(34px,4.5vw,60px);font-weight:900;line-height:1.2;margin-bottom:20px}
+  .theme-card h3 em{color:var(--gold);font-style:normal}
+  .theme-card .sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:var(--gold);margin-bottom:28px}
+  .theme-card p{font-size:16px;line-height:1.95;max-width:780px;color:#e0d6c4}
+
+  /* ============ Pillars 4 支柱 ============ */
+  .pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;border:1px solid var(--line);background:#fff;margin-top:48px}
+  .pillar{padding:36px 32px;border-right:1px solid var(--line);position:relative;transition:.3s}
+  .pillar:last-child{border-right:none}
+  .pillar:hover{background:var(--soft)}
+  .pillar .num{font-family:'Cormorant Garamond',serif;font-size:13px;letter-spacing:4px;color:var(--accent);font-weight:700;margin-bottom:14px}
+  .pillar h4{font-family:'Noto Serif SC',serif;font-size:22px;font-weight:700;color:var(--ink);margin-bottom:14px;line-height:1.4}
+  .pillar p{font-size:13px;color:var(--ink-2);line-height:1.85}
+  @media(max-width:880px){.pillars{grid-template-columns:1fr}.pillar{border-right:none;border-bottom:1px solid var(--line)}.pillar:last-child{border-bottom:none}}
+
+  /* ============ Idea Cards ============ */
+  .idea-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:0;border:1px solid var(--line);background:#fff;margin-top:32px}
+  .idea-cell{padding:48px 36px;border-right:1px solid var(--line);transition:.3s;position:relative}
+  .idea-cell:last-child{border-right:none}
+  .idea-cell:hover{background:var(--soft)}
+  .idea-cell .tag{display:inline-block;padding:4px 12px;background:var(--ink);color:var(--paper);font-family:'Cormorant Garamond',serif;font-size:11px;letter-spacing:3px;font-weight:600;margin-bottom:24px}
+  .idea-cell h4{font-family:'Noto Serif SC',serif;font-size:24px;color:var(--ink);font-weight:700;line-height:1.4;margin-bottom:24px}
+  .idea-cell h4 em{color:var(--accent);font-style:normal}
+  .idea-cell p{font-size:13.5px;color:var(--ink-2);line-height:1.9;margin-bottom:14px}
+  .idea-cell p b{color:var(--ink);font-weight:600}
+  .idea-effect{margin-top:22px;padding:16px 18px;background:var(--paper-2);border-left:3px solid var(--accent);font-size:12.5px;color:var(--ink);line-height:1.7}
+  .idea-effect b{color:var(--accent);font-family:'Cormorant Garamond',serif;font-weight:700;font-size:16px;margin:0 2px}
+  @media(max-width:880px){.idea-grid{grid-template-columns:1fr}.idea-cell{border-right:none;border-bottom:1px solid var(--line)}.idea-cell:last-child{border-bottom:none}}
+
+  /* ============ Timeline ============ */
+  .tl{margin-top:48px}
+  .tl-row{display:grid;grid-template-columns:200px 1fr;gap:48px;padding:36px 0;border-bottom:1px dashed var(--line);align-items:start}
+  .tl-row:last-child{border-bottom:none}
+  .tl-stage{font-family:'Cormorant Garamond',serif;color:var(--accent);letter-spacing:3px;font-size:14px;font-weight:700;margin-bottom:8px}
+  .tl-time{font-size:12px;color:var(--ink-3);letter-spacing:2px}
+  .tl-name{font-family:'Noto Serif SC',serif;font-size:28px;font-weight:700;color:var(--ink);margin-top:6px}
+  .tl-content{display:flex;flex-direction:column;gap:14px}
+  .tl-content > p{font-size:14px;color:var(--ink-2);line-height:1.85}
+  .tl-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;border:1px solid var(--line);margin-top:8px}
+  .tl-action{padding:14px 18px;border-right:1px solid var(--line);font-size:12.5px;color:var(--ink-2);line-height:1.6}
+  .tl-action:last-child{border-right:none}
+  .tl-action b{color:var(--accent);display:block;margin-bottom:4px;font-weight:700;font-size:13px}
+  @media(max-width:880px){.tl-row{grid-template-columns:1fr;gap:16px}.tl-actions{grid-template-columns:1fr}.tl-action{border-right:none;border-bottom:1px solid var(--line)}.tl-action:last-child{border-bottom:none}}
+
+  /* ============ Budget & KPI ============ */
+  .bk-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:36px;margin-top:48px}
+  @media(max-width:880px){.bk-grid{grid-template-columns:1fr}}
+  .bk-card{background:#fff;border:1px solid var(--line);border-radius:6px;padding:40px 36px}
+  .bk-card h3{font-family:'Noto Serif SC',serif;font-size:22px;color:var(--ink);font-weight:700;margin-bottom:6px}
+  .bk-card .sub{font-size:12px;color:var(--ink-3);letter-spacing:2px;margin-bottom:24px}
+  .bg-row{display:grid;grid-template-columns:200px 1fr 60px;gap:18px;align-items:center;padding:13px 0;border-bottom:1px dashed var(--line);font-size:14px}
+  .bg-row:last-child{border-bottom:none}
+  .bg-name{color:var(--ink-2)}
+  .bg-bar{height:8px;background:var(--paper-2);border-radius:4px;overflow:hidden;position:relative}
+  .bg-fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent-2));width:0;transition:width 1.5s ease-out}
+  .bg-pct{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:700;color:var(--accent);text-align:right}
+
+  .kpi-card-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1px solid var(--line);background:#fff}
+  .kpi-c{padding:24px 24px 22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fff 0%,#fcfaf6 100%)}
+  .kpi-c:nth-child(2n){border-right:none}
+  .kpi-c:nth-last-child(-n+2){border-bottom:none}
+  .kpi-c .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+  .kpi-c .ic{width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:var(--soft);color:var(--accent);font-size:16px}
+  .kpi-c .l{font-size:12px;letter-spacing:2px;color:var(--ink-3);font-family:'Cormorant Garamond',serif;text-transform:uppercase}
+  .kpi-c .v{font-family:'Noto Serif SC',serif;font-size:18px;line-height:1.5;color:var(--ink);font-weight:700}
+  .kpi-c .sub{margin-top:10px;font-size:12px;line-height:1.8;color:var(--ink-2)}
+
+  /* ============ Card display ============ */
+  .card-section{background:var(--paper-2);text-align:center;padding:120px 4vw}
+  .card-frame{display:inline-block;padding:18px;background:#fff;border:1px solid var(--line);box-shadow:0 24px 60px rgba(28,22,17,.12);margin:48px auto 32px;max-width:100%;border-radius:6px}
+  .card-frame img{display:block;width:100%;max-width:760px;border-radius:3px}
+  .btn{padding:14px 32px;border-radius:0;font-size:13px;letter-spacing:3px;text-decoration:none;transition:.3s;display:inline-flex;align-items:center;gap:8px;font-weight:600}
+  .btn-primary{background:var(--accent);color:#fff;border:1px solid var(--accent)}
+  .btn-primary:hover{background:transparent;color:var(--accent)}
+  .btn-ghost{border:1px solid var(--ink);color:var(--ink)}
+  .btn-ghost:hover{background:var(--ink);color:var(--paper)}
+  .card-actions{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:24px}
+
+  /* ============ Cases ============ */
+  .cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;border:1px solid var(--line);background:#fff;margin-top:48px}
+  .case-c{padding:24px 22px;border-right:1px solid var(--line);transition:.3s;background:linear-gradient(180deg,#fff 0%,#fcfaf6 100%)}
+  .case-c:last-child{border-right:none}
+  .case-c:hover{background:var(--soft)}
+  .case-c .tagx{display:inline-block;padding:4px 10px;border-radius:999px;background:var(--soft);border:1px solid var(--line);font-size:11px;letter-spacing:1px;color:var(--accent);margin-bottom:12px}
+  .case-c .nm{font-family:'Noto Serif SC',serif;font-size:18px;font-weight:700;color:var(--ink);margin-bottom:10px;line-height:1.5}
+  .case-c .pl{font-size:13px;color:var(--ink-2);line-height:1.8;margin-bottom:14px}
+  .case-c .ig{padding-top:12px;border-top:1px dashed var(--line);font-size:12px;color:var(--accent);line-height:1.65;font-weight:600}
+  @media(max-width:880px){.cases{grid-template-columns:1fr}.case-c{border-right:none;border-bottom:1px solid var(--line)}.case-c:last-child{border-bottom:none}}
+
+  /* ============ Footer ============ */
+  footer{padding:60px 8vw;background:var(--ink);color:var(--paper);text-align:center}
+  footer .brand{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--gold);letter-spacing:8px;margin-bottom:14px;font-weight:700}
+  footer .desc{color:var(--paper-2);font-size:12px;letter-spacing:3px;margin-bottom:24px}
+  footer .links{display:flex;justify-content:center;gap:24px;font-size:12px;flex-wrap:wrap}
+  footer a{color:var(--gold);text-decoration:none;letter-spacing:2px;transition:.3s}
+  footer a:hover{color:#fff}
+
+  @media(max-width:768px){
+    section{padding:80px 6vw}
+    .top-bar{font-size:10px}
+    .tabs{padding:14px 6vw}
+  }
+</style>
+<style>
+figure.pic{margin:18px 0;border-radius:12px;overflow:hidden;box-shadow:0 14px 34px rgba(28,22,17,.12);background:var(--soft)}
+figure.pic img{width:100%;display:block}
+figure.pic figcaption{padding:10px 16px;font-size:12px;color:var(--ink-3);background:var(--soft);border-top:1px solid var(--line);letter-spacing:.3px}
+figure.pic.pic-compact img{height:240px;object-fit:cover}
+figure.pic.pic-hero img{height:280px;object-fit:cover}
+@media(max-width:880px){figure.pic.pic-compact img,figure.pic.pic-hero img{height:auto}}
+.pic-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0}
+  .city-grid figure img{height:156px;object-fit:cover}
+  .kol-hero img{height:190px;object-fit:cover}
+.pic-grid figure{margin:0}
+.pic-grid figcaption{font-size:12px}
+  .idea-thumb{width:100%;height:168px;object-fit:cover;border-radius:8px;margin-bottom:14px;display:block}
+.kol-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+.kol-card{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;transition:.3s}
+.kol-card:hover{box-shadow:0 14px 34px rgba(28,22,17,.12);transform:translateY(-3px)}
+.kol-card>img{width:100%;height:205px;object-fit:cover;display:block}
+.kol-body{padding:24px 22px 26px;display:flex;flex-direction:column;gap:13px;flex:1}
+.kol-cat{font-family:'Cormorant Garamond',serif;font-size:11px;letter-spacing:3px;color:var(--accent);font-weight:700}
+.kol-body h4{font-family:'Noto Serif SC',serif;font-size:21px;color:var(--ink);margin:0;font-weight:700;line-height:1.4}
+.kol-names{display:flex;flex-wrap:wrap;gap:8px}
+.kol-name{background:var(--soft);border:1px solid var(--line);padding:5px 12px;font-size:12.5px;color:var(--ink);border-radius:30px;white-space:nowrap}
+.kol-play{font-size:12.5px;color:var(--ink-2);line-height:1.85;margin:0}
+.kol-play b{color:var(--accent);font-weight:600}
+.kol-note{font-size:12px;color:var(--ink-2);margin-top:16px;line-height:1.8;opacity:.78}
+@media(max-width:880px){.kol-grid{grid-template-columns:1fr}}
+.feat-img{width:100%;border-radius:12px;margin:8px 0 26px;box-shadow:0 18px 44px rgba(28,22,17,.16);display:block}
+@media(max-width:880px){.pic-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="top-bar">
+    <span class="brand">CARPOLY · 嘉宝莉</span>
+    <span>2027 CITY GOOD WALL PLAN · 抖音主阵地</span>
+  </div>
+  <div class="hero-eyebrow">CREATIVE PROPOSAL · 嘉宝莉艺术漆 × 城市好墙计划</div>
+  <h1 class="hero-cn">艺术漆 <em>就选嘉宝莉</em><br>把一座城市的非遗 <em>刷进一面墙</em></h1>
+  <p class="hero-en">Art Coating, Choose Carpoly · Bring the City's Heritage Home, One Wall at a Time</p>
+  <p class="hero-tagline">抖音是<strong>内容与团购交易闭环主阵地</strong>，小红书 / 微博做<strong>站外种草声量引流</strong>、回流抖音成交；用<strong>非遗地标解决认知、好墙标准解决信任、团购锁客包 + 万人团解决到店</strong>，并以 AIGC × 实拍双轨引擎与统一视觉，把「艺术漆，就选嘉宝莉」做成条件反射。</p>
+  <div class="hero-meta">
+    <div class="meta-item"><div class="label">主阵地</div><div class="value">抖音</div><div class="sub">内容 + 交易闭环</div></div>
+    <div class="meta-item"><div class="label">母 IP</div><div class="value">城市好墙计划</div><div class="sub">一墙入城 · 满室生美</div></div>
+    <div class="meta-item"><div class="label">四城节点</div><div class="value">四城四节点</div><div class="sub">广州·武汉·南昌·南京</div></div>
+    <div class="meta-item"><div class="label">创意引擎</div><div class="value">AIGC × 实拍</div><div class="sub">双轨混编</div></div>
+  </div>
+</section>
+
+<div class="tabs">
+  <div class="tabs-inner">
+    <button class="tab-btn active" data-tab="sec00"><span class="tnum">00</span>提案概览</button>
+    <button class="tab-btn" data-tab="sec01"><span class="tnum">01</span>行业诊断</button>
+    <button class="tab-btn" data-tab="sec02"><span class="tnum">02</span>平台分工与热点</button>
+    <button class="tab-btn" data-tab="sec03"><span class="tnum">03</span>创意母题与色谱</button>
+    <button class="tab-btn" data-tab="sec04"><span class="tnum">04</span>头部博主</button>
+    <button class="tab-btn" data-tab="sec05"><span class="tnum">05</span>八大创意 IDEA</button>
+    <button class="tab-btn" data-tab="sec06"><span class="tnum">06</span>AIGC×实拍双轨</button>
+  </div>
+</div>
+
+<div class="tab-content">
+
+<section id="sec00" class="tab-pane active">
+  <div class="section-head">
+    <div class="left"><div class="section-num">00 · OVERVIEW</div><h2 class="title">一条心智路径，<em>一个交易主场</em></h2></div>
+    <div class="desc">认知 → 信任 → 到店三级跳；声量全网造，成交只在抖音落。</div>
+  </div>
+  <figure class="pic pic-hero"><img src="assets/000_hero_kv.png" alt="主视觉 把城市非遗住进一面艺术墙"><figcaption>主视觉 · 把城市非遗住进一面艺术墙（嘉宝莉中国色 · 高定新中式）</figcaption></figure>
+  <div class="kpi-row">
+    <div class="kpi-cell"><div class="en">AWARENESS</div><div class="num">认知</div><div class="cn">让「选艺术漆」成第一反应<br>非遗地标 + 中式美学 + 头部破圈</div></div>
+    <div class="kpi-cell"><div class="en">TRUST</div><div class="num">信任</div><div class="cn">让「国民好品牌」扎根<br>好墙标准 + 透明测评 + 央企背书</div></div>
+    <div class="kpi-cell"><div class="en">ACTION</div><div class="num">到店</div><div class="cn">让「就选嘉宝莉」成行动<br>团购锁客包 + 万人团 + 门店轻决策</div></div>
+  </div>
+  <div class="theme-card">
+    <div class="label">BIG IDEA</div>
+    <h2 style="font-family:'Noto Serif SC',serif;font-size:40px;line-height:1.4;margin:18px 0 10px">艺术漆，<span style="color:var(--gold)">就选嘉宝莉</span></h2>
+    <p style="color:var(--paper-2);font-size:16px;line-height:1.9;max-width:780px">艺术漆真正的对手，不是隔壁品牌的乳胶漆，而是消费者家里那面「将就的白墙」。品类教育别人已经做完，现在是抢占「艺术漆＝嘉宝莉」心智成本最低的窗口期。</p>
+  </div>
+  <div class="matrix" style="margin-top:36px">
+    <div class="mx-row mx-head"><div class="mx-cell">平台</div><div class="mx-cell">角色</div><div class="mx-cell">承担动作</div><div class="mx-cell">交易归属</div></div>
+    <div class="mx-row"><div class="mx-cell"><b>抖音</b></div><div class="mx-cell">主阵地·交易闭环</div><div class="mx-cell">引爆 / 搜索 / 直播团购 / 同城到店 / 核销 / 招商</div><div class="mx-cell"><span class="mx-tag live">全部成交在抖音</span></div></div>
+    <div class="mx-row"><div class="mx-cell"><b>小红书</b></div><div class="mx-cell">站外种草</div><div class="mx-cell">审美种草、避坑笔记，导流抖音</div><div class="mx-cell"><span class="mx-tag">回流抖音成交</span></div></div>
+    <div class="mx-row"><div class="mx-cell"><b>微博</b></div><div class="mx-cell">站外声量</div><div class="mx-cell">话题造势、官媒明星联动</div><div class="mx-cell"><span class="mx-tag">回流抖音成交</span></div></div>
+  </div>
+</section>
+
+<section id="sec01" class="tab-pane">
+  <div class="section-head">
+    <div class="left"><div class="section-num">01 · DIAGNOSIS</div><h2 class="title">一个<em>有增速、没主权</em>的品类</h2></div>
+    <div class="desc">数据来自中国涂料工业协会、涂界、新国标及公开报道，存在多口径差异，对外以品牌方数据复核。</div>
+  </div>
+  <div class="kpi-row">
+    <div class="kpi-cell"><div class="en">MARKET 2025</div><div class="num">≈121.9 亿</div><div class="cn">市场规模 · 同比 +16%<br>远高于涂料行业 4–5%</div></div>
+    <div class="kpi-cell"><div class="en">PENETRATION</div><div class="num">37.2%→45%</div><div class="cn">全屋通铺渗透率<br>认知度约 65%</div></div>
+    <div class="kpi-cell"><div class="en">CONCENTRATION</div><div class="num">CR10 &lt; 23%</div><div class="cn">2000+ 品牌<br>品类主权空位</div></div>
+    <div class="kpi-cell"><div class="en">RENOVATION</div><div class="num">≈50%</div><div class="cn">重涂市场占比<br>存量焕新是主池</div></div>
+  </div>
+  <div class="matrix" style="margin-top:36px">
+    <div class="mx-row mx-head"><div class="mx-cell">三大缺口</div><div class="mx-cell">现状</div><div class="mx-cell">创意补位</div><div class="mx-cell">目标</div></div>
+    <div class="mx-row"><div class="mx-cell"><b>认知缺口</b></div><div class="mx-cell">知道艺术漆好，但没绑定到品牌</div><div class="mx-cell">非遗城市大事件 + 头部记忆点</div><div class="mx-cell"><span class="mx-tag live">认知</span></div></div>
+    <div class="mx-row"><div class="mx-cell"><b>内容缺口</b></div><div class="mx-cell">墙面内容被零散施工队占据</div><div class="mx-cell">五层内容矩阵夺回话语权</div><div class="mx-cell"><span class="mx-tag">认知/信任</span></div></div>
+    <div class="mx-row"><div class="mx-cell"><b>信任缺口</b></div><div class="mx-cell">环保、施工、售后翻车焦虑重</div><div class="mx-cell">好墙标准 + 透明实验室 + 央企</div><div class="mx-cell"><span class="mx-tag warn">信任/到店</span></div></div>
+  </div>
+  <div class="cases" style="margin-top:36px">
+    <div class="case-c"><div class="nm">三棵树</div><div class="pl">艺术漆销量领先 + 国潮 + 6000 店 + 东方色彩数据库。</div><div class="ig">▶ 用非遗城市内容错位，避开正面拼门店</div></div>
+    <div class="case-c"><div class="nm">立邦</div><div class="pl">立邦到家 + 魔方模块化服务，累计服务超 200 万家庭。</div><div class="ig">▶ 用标准可查、内容可信建信任捷径</div></div>
+    <div class="case-c"><div class="nm">美涂士</div><div class="pl">行业首创气凝胶隔热艺术漆，主打功能美学。</div><div class="ig">▶ 抢占「好墙标准首创者」心智</div></div>
+    <div class="case-c"><div class="nm">多乐士</div><div class="pl">八大安心保障 + 场景化轻决策。</div><div class="ig">▶ 保障化、轻决策是到店共同方向</div></div>
+  </div>
+</section>
+
+<section id="sec02" class="tab-pane">
+  <div class="section-head">
+    <div class="left"><div class="section-num">02 · PLATFORMS</div><h2 class="title">平台分工 × <em>跨平台引流</em></h2></div>
+    <div class="desc">声量全网造、团购交易抖音落：站外内容统一话题、统一视觉，最终经抖音搜索品专 / 直播团购 / 同城团购券收口回抖音，引流可追踪、成交可归因。</div>
+  </div>
+  <div class="platform-row">
+    <div class="pf-card pf-douyin">
+      <div class="pf-head"><div class="pf-icon">🎵</div><div><div class="pf-name">抖音 · 主阵地闭环</div><div class="pf-en">DOUYIN · CLOSED LOOP</div></div></div>
+      <div class="pf-list">
+        <a class="pf-item" href="https://www.douyin.com/search/%23%E6%8A%8A%E5%9F%8E%E5%B8%82%E4%BD%8F%E8%BF%9B%E5%AE%B6%E9%87%8C?type=general" target="_blank" rel="noopener"><b>#把城市住进家里</b><span class="heat">母话题</span><span class="ext">↗</span></a>
+        <a class="pf-item" href="https://www.douyin.com/search/%E8%89%BA%E6%9C%AF%E6%BC%86?type=general" target="_blank" rel="noopener"><b>艺术漆</b><span class="heat">品类词</span><span class="ext">↗</span></a>
+        <a class="pf-item" href="https://www.douyin.com/search/%E5%A2%99%E9%9D%A2%E7%BF%BB%E6%96%B0?type=general" target="_blank" rel="noopener"><b>墙面翻新</b><span class="heat">重涂刚需</span><span class="ext">↗</span></a>
+        <a class="pf-item" href="https://www.douyin.com/search/%E6%96%B0%E4%B8%AD%E5%BC%8F%E5%AE%B6%E8%A3%85?type=general" target="_blank" rel="noopener"><b>新中式家装</b><span class="heat">中式美学</span><span class="ext">↗</span></a>
+        <a class="pf-item" href="https://www.douyin.com/search/%E6%97%A7%E6%88%BF%E6%94%B9%E9%80%A0?type=general" target="_blank" rel="noopener"><b>旧房改造</b><span class="heat">存量焕新</span><span class="ext">↗</span></a>
+        <a class="pf-item" href="https://www.douyin.com/search/%E9%9D%9E%E9%81%97?type=general" target="_blank" rel="noopener"><b>非遗</b><span class="heat">文化破圈</span><span class="ext">↗</span></a>
+      </div>
+    </div>
+    <div class="pf-card pf-xhs">
+      <div class="pf-head"><div class="pf-icon">📕</div><div><div class="pf-name">小红书 · 站外种草</div><div class="pf-en">REFERRAL</div></div></div>
+      <div class="pf-list">
+        <a class="pf-item" href="https://www.xiaohongshu.com/search_result?keyword=%E8%89%BA%E6%9C%AF%E6%BC%86%E9%85%8D%E8%89%B2&amp;source=web_search_result_notes" target="_blank" rel="noopener"><b>艺术漆配色</b><span class="heat">制造向往</span><span class="ext">↗</span></a>
+        <a class="pf-item" href="https://www.xiaohongshu.com/search_result?keyword=%E8%89%BA%E6%9C%AF%E6%BC%86%E6%80%8E%E4%B9%88%E9%80%89&amp;source=web_search_result_notes" target="_blank" rel="noopener"><b>艺术漆怎么选</b><span class="heat">导流测评</span><span class="ext">↗</span></a>
+        <a class="pf-item" href="https://www.xiaohongshu.com/search_result?keyword=%E6%96%B0%E4%B8%AD%E5%BC%8F%E8%83%8C%E6%99%AF%E5%A2%99&amp;source=web_search_result_notes" target="_blank" rel="noopener"><b>新中式背景墙</b><span class="heat">改造出片</span><span class="ext">↗</span></a>
+        <a class="pf-item" href="https://www.xiaohongshu.com/search_result?keyword=%E5%A2%99%E9%9D%A2%E7%BF%BB%E6%96%B0%E9%81%BF%E5%9D%91&amp;source=web_search_result_notes" target="_blank" rel="noopener"><b>墙面翻新避坑</b><span class="heat">痛点共鸣</span><span class="ext">↗</span></a>
+        <a class="pf-item" href="https://www.xiaohongshu.com/search_result?keyword=%E5%BE%AE%E6%B0%B4%E6%B3%A5%E4%BE%98%E5%AF%82%E9%A3%8E&amp;source=web_search_result_notes" target="_blank" rel="noopener"><b>微水泥侘寂风</b><span class="heat">质感趋势</span><span class="ext">↗</span></a>
+        <a class="pf-item" href="https://www.xiaohongshu.com/search_result?keyword=%E5%AE%B6%E8%A3%85%E9%AB%98%E7%BA%A7%E6%84%9F&amp;source=web_search_result_notes" target="_blank" rel="noopener"><b>家装高级感</b><span class="heat">颜值表达</span><span class="ext">↗</span></a>
+      </div>
+    </div>
+    <div class="pf-card pf-weibo">
+      <div class="pf-head"><div class="pf-icon">🔴</div><div><div class="pf-name">微博 · 站外声量</div><div class="pf-en">REFERRAL</div></div></div>
+      <div class="pf-list">
+        <a class="pf-item" href="https://s.weibo.com/weibo?q=%E4%B8%AD%E5%BC%8F%E7%BE%8E%E5%AD%A6" target="_blank" rel="noopener"><b>中式美学</b><span class="heat">文化议题</span><span class="ext">↗</span></a>
+        <a class="pf-item" href="https://s.weibo.com/weibo?q=%E9%9D%9E%E9%81%97%E4%B8%8A%E6%96%B0%E4%BA%86" target="_blank" rel="noopener"><b>非遗上新了</b><span class="heat">国潮热点</span><span class="ext">↗</span></a>
+        <a class="pf-item" href="https://s.weibo.com/weibo?q=%E5%9B%BD%E8%B4%A7%E5%93%81%E7%89%8C" target="_blank" rel="noopener"><b>国货品牌</b><span class="heat">国民信任</span><span class="ext">↗</span></a>
+        <a class="pf-item" href="https://s.weibo.com/weibo?q=%E5%AE%B6%E5%B1%85%E9%AB%98%E7%BA%A7%E6%84%9F" target="_blank" rel="noopener"><b>家居高级感</b><span class="heat">审美破圈</span><span class="ext">↗</span></a>
+        <a class="pf-item" href="https://s.weibo.com/weibo?q=%E6%97%A7%E6%88%BF%E6%94%B9%E9%80%A0" target="_blank" rel="noopener"><b>旧房改造</b><span class="heat">民生共鸣</span><span class="ext">↗</span></a>
+        <a class="pf-item" href="https://s.weibo.com/weibo?q=%E5%A4%AE%E8%A7%86%E9%9D%9E%E9%81%97" target="_blank" rel="noopener"><b>央视非遗</b><span class="heat">权威背书</span><span class="ext">↗</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sec03" class="tab-pane">
+  <div class="section-head">
+    <div class="left"><div class="section-num">03 · THEME</div><h2 class="title">创意母题与<em>嘉宝莉中国色</em></h2></div>
+    <div class="desc">反共识：消费者要的不是一桶漆，而是一面让家更好看更安心的好墙。</div>
+  </div>
+  <div class="theme-card insight-card">
+    <div class="label">INSIGHT · 反共识洞察</div>
+    <h2>把四座城市的非遗，转译成可上墙的<em>嘉宝莉中国色</em>——既是内容母题，也是可售卖的产品资产。</h2>
+    <div class="insight-note">
+      <div class="insight-item"><b>主题串联</b><span>统一用「城市好墙计划 / 把城市住进家里」做全年主线，所有城市事件都回到同一母题。</span></div>
+      <div class="insight-item"><b>活动怎么做</b><span>广州启幕做城市事件，武汉 618 做万人团转化，南昌 917 做口碑发布，南京 Q4 做年度收官与招商。</span></div>
+      <div class="insight-item"><b>内容怎么收口</b><span>非遗地标负责认知，透明实验室负责信任，团购锁客包 + 万人团负责到店与成交。</span></div>
+    </div>
+  </div>
+  <div class="pic-grid city-grid">
+    <figure class="pic"><img src="assets/001_city_gz.png" alt="广州醒狮红"><figcaption>广州 · 醒狮 × 岭南骑楼｜朱砂醒狮红</figcaption></figure>
+    <figure class="pic"><img src="assets/002_city_wh.png" alt="武汉汉绣金"><figcaption>武汉 · 黄鹤楼 × 楚凤汉绣｜鎏金汉绣</figcaption></figure>
+    <figure class="pic"><img src="assets/003_city_nc.png" alt="南昌滕王阁晚霞"><figcaption>南昌 · 滕王阁 × 赣瓷｜晚霞珊瑚釉光</figcaption></figure>
+    <figure class="pic"><img src="assets/004_city_nj.png" alt="南京云锦黛金"><figcaption>南京 · 秦淮河 × 云锦｜云锦黛金</figcaption></figure>
+  </div>
+  <div class="matrix slogan-matrix">
+    <div class="mx-row mx-head"><div class="mx-cell">层级</div><div class="mx-cell">Slogan</div><div class="mx-cell">场景</div></div>
+    <div class="mx-row"><div class="mx-cell"><b>主主张</b></div><div class="mx-cell">艺术漆，就选嘉宝莉</div><div class="mx-cell">全年收口 · 大片 · KV</div></div>
+    <div class="mx-row"><div class="mx-cell"><b>母 IP</b></div><div class="mx-cell">一墙入城 · 满室生美 / #把城市住进家里</div><div class="mx-cell">城市事件 · 非遗</div></div>
+    <div class="mx-row"><div class="mx-cell"><b>产品层</b></div><div class="mx-cell">一面好墙，认准嘉宝莉</div><div class="mx-cell">种草 · 直播间</div></div>
+    <div class="mx-row"><div class="mx-cell"><b>信任层</b></div><div class="mx-cell">好墙有标准，艺术漆选嘉宝莉</div><div class="mx-cell">测评 · 标准 · 央企</div></div>
+    <div class="mx-row"><div class="mx-cell"><b>行动层</b></div><div class="mx-cell">焕新一面墙，就找嘉宝莉</div><div class="mx-cell">团购 · 到店 · 量房</div></div>
+  </div>
+</section>
+
+<section id="sec04" class="tab-pane">
+  <div class="section-head">
+    <div class="left"><div class="section-num">04 · KOL</div><h2 class="title title-kol">用<em>大博主</em>切进品牌记忆点</h2></div>
+    <div class="desc">头部博主干破圈、专业博主建信任、本地博主做到店，所有链路收口抖音。</div>
+  </div>
+  <figure class="pic pic-compact kol-hero" style="max-width:760px"><img src="assets/005_scene_event.png" alt="非遗大事件 头部达人与匠人共创城市好墙"><figcaption>头部达人 + 非遗匠人共创城市好墙（示意）</figcaption></figure>
+  <div class="matrix">
+    <div class="mx-row mx-head"><div class="mx-cell">层级</div><div class="mx-cell">达人类型</div><div class="mx-cell">心智任务 / 打法</div><div class="mx-cell">目标</div></div>
+    <div class="mx-row"><div class="mx-cell"><b>塔尖·文化破圈</b></div><div class="mx-cell">头部传统文化 / 非遗达人（千万粉，江寻千·九月这一类）</div><div class="mx-cell">行业首发大事件，共创非遗好墙 Big Day</div><div class="mx-cell"><span class="mx-tag live">认知</span></div></div>
+    <div class="mx-row"><div class="mx-cell"><b>塔尖·国民声量</b></div><div class="mx-cell">国民艺人 / 明星（已验证汪苏泷、陈意涵等带动力）</div><div class="mx-cell">泛人群破圈、央企好感、发起话题破圈 / 内容植入</div><div class="mx-cell"><span class="mx-tag live">认知/信任</span></div></div>
+    <div class="mx-row"><div class="mx-cell"><b>腰部·专业背书</b></div><div class="mx-cell">头部家居 / 设计 / 装修大 V</div><div class="mx-cell">设计师家改、配色、背景墙、选色干货</div><div class="mx-cell"><span class="mx-tag">认知/信任</span></div></div>
+    <div class="mx-row"><div class="mx-cell"><b>腰部·硬核信任</b></div><div class="mx-cell">测评 / 工艺 / 科普博主</div><div class="mx-cell">透明实验室、9 项标准实测、环保可视化</div><div class="mx-cell"><span class="mx-tag warn">信任</span></div></div>
+    <div class="mx-row"><div class="mx-cell"><b>本地·到店转化</b></div><div class="mx-cell">同城家居 / 本地生活达人（每城 10–20 位）</div><div class="mx-cell">探店、样板间打卡、团购口播、到店礼</div><div class="mx-cell"><span class="mx-tag warn">到店</span></div></div>
+    <div class="mx-row"><div class="mx-cell"><b>基础·真实口碑</b></div><div class="mx-cell">真实业主 / 持证工匠 UGC</div><div class="mx-cell">917 户焕新故事、工艺记录、入住回访</div><div class="mx-cell"><span class="mx-tag">信任/到店</span></div></div>
+  </div>
+
+  <h3 style="font-family:'Noto Serif SC',serif;font-size:27px;color:var(--ink);margin:46px 0 4px;font-weight:700">重点博主阵容 · <em style="color:var(--accent);font-style:normal">三类破圈组合</em></h3>
+  <p style="font-size:14px;color:var(--ink-2);margin-bottom:6px">非遗博主干文化破圈、影视飓风型博主干电影级声量、AI 内容博主干话题与产能，全部收口抖音成交。</p>
+  <div class="kol-grid">
+    <div class="kol-card">
+      <img src="assets/006_kol_heritage.png" alt="非遗博主概念示意">
+      <div class="kol-body">
+        <div class="kol-cat">HERITAGE KOL · 认知</div>
+        <h4>① 非遗博主<br>文化破圈组合</h4>
+        <div class="kol-names">
+          <span class="kol-name">江寻千（九月）</span><span class="kol-name">李子柒</span><span class="kol-name">彭南科</span><span class="kol-name">南翔不爱吃饭</span><span class="kol-name">山白</span><span class="kol-name">苏清吾</span>
+        </div>
+        <p class="kol-play"><b>▸ 玩法：</b>非遗地标好墙共创、匠人造墙纪录大片、广州 Big Day 首发，带 #把城市住进家里 冲上热榜，官媒转发放大信任。</p>
+      </div>
+    </div>
+    <div class="kol-card">
+      <img src="assets/007_kol_film.png" alt="影视飓风型破圈博主概念示意">
+      <div class="kol-body">
+        <div class="kol-cat">CINEMATIC KOL · 认知/破圈</div>
+        <h4>② 影视飓风型破圈博主<br>高制作影像组合</h4>
+        <div class="kol-names">
+          <span class="kol-name">影视飓风（Tim）</span><span class="kol-name">亿点点不一样</span><span class="kol-name">老师好我叫何同学</span><span class="kol-name">星球研究所</span><span class="kol-name">狂阿弥</span>
+        </div>
+        <p class="kol-play"><b>▸ 玩法：</b>把《一面非遗好墙》拍成电影级品牌大片，幕后拍摄、硬核工艺与设备解析本身即内容，用高制作质感完成泛人群破圈。</p>
+      </div>
+    </div>
+    <div class="kol-card">
+      <img src="assets/008_kol_ai.png" alt="AI内容博主概念示意">
+      <div class="kol-body">
+        <div class="kol-cat">AI KOL · 认知/转化</div>
+        <h4>③ AI 内容博主<br>AIGC 广告植入组合</h4>
+        <div class="kol-names">
+          <span class="kol-name">卡兹克</span><span class="kol-name">归藏</span><span class="kol-name">李继刚</span><span class="kol-name">秋叶大叔</span><span class="kol-name">即梦生态共创达人池</span>
+        </div>
+        <p class="kol-play"><b>▸ 玩法：</b>把嘉宝莉非遗纹样、四城色谱、团购锁价权益植入 AI 创作者日常作品和教程内容里，做「软广告种草 + 评论区引导搜抖音团购」的广告植入链路。</p>
+      </div>
+    </div>
+  </div>
+  <p class="kol-note">注：以上博主照片均为 AI 概念示意图（非真人肖像）；博主名单为方向性建议，最终合作以星图在架状态、档期与报价核实为准。</p>
+</section>
+
+<section id="sec05" class="tab-pane">
+  <div class="section-head">
+    <div class="left"><div class="section-num">05 · BIG IDEAS</div><h2 class="title">九大<em>创意 IDEA</em></h2></div>
+    <div class="desc">九大创意按同一条主题串联：城市好墙计划 → 非遗中国色 → 团购锁客包 / 万人团 / 服务开放日承接成交。</div>
+  </div>
+  <div class="idea-grid">
+    <div class="idea-cell"><img class="idea-thumb" src="assets/005_scene_event.png" alt=""><span class="tag">IDEA 01 · 认知</span><h4>《一面非遗好墙》启幕 Big Day</h4><p>3 月广州，头部非遗达人 + 醒狮骑楼共创城市地标好墙，发起四城接力。提线木偶案例单条播放超 6000 万、热榜 TOP2。</p><p class="idea-effect">▶ 达人首发 → 话题 #把城市住进家里 → 搜索品专 → 启幕直播蓄水。</p></div>
+    <div class="idea-cell"><img class="idea-thumb" src="assets/009_scene_lab.png" alt=""><span class="tag">IDEA 02 · 信任</span><h4>好墙 9 项标准 ×「透明实验室」</h4><p>把环保、耐擦洗、防潮防霉、肌理还原、工艺剖面做成可看可验的实验短视频，联合检测机构背书。</p><p class="idea-effect">▶ 测评合集 + 搜索置顶报告 + 直播间信任状，目标播放 5000 万+。</p></div>
+    <div class="idea-cell"><img class="idea-thumb" src="assets/003_city_nc.png" alt=""><span class="tag">IDEA 03 · 认知/信任</span><h4>《一城一色谱》非遗色卡数字化</h4><p>四城非遗转译为可上墙的嘉宝莉中国色，每套色绑定非遗故事 + 搭配方案 + 抖音专属色货组。</p><p class="idea-effect">▶ 美学达人演绎 → 在线试色 → 专供色承接 → 门店看大样。</p></div>
+    <div class="idea-cell"><img class="idea-thumb" src="assets/010_scene_lock_pack.png" alt="抖音团购预售锁客包场景"><span class="tag">IDEA 04 · 到店</span><h4>团购客户锁客包：抖音团购预售</h4><p>不做纯商城专供品，改为团购客户更好理解的「锁价包 / 试色包 / 到店礼 / 量房权益」组合，用低门槛预售先把高客单决策锁住。</p><p class="idea-effect">▶ 抖音闭环：短视频种草 → 直播间团购预售 → 同城团购券 → 到店量房 / 核销履约。</p></div>
+    <div class="idea-cell"><img class="idea-thumb" src="assets/011_scene_live.png" alt=""><span class="tag">IDEA 05 · 到店</span><h4>好墙焕新万人团（618 武汉大场）</h4><p>黄鹤楼 × 汉绣实景直播，三段式成交（痛点→工艺→试色/量房/锁价定金），多城门店联播、履约数据上墙。</p><p class="idea-effect">▶ 大场团购 → 同城券核销 → 数据回流沉淀 SOP。</p></div>
+    <div class="idea-cell"><img class="idea-thumb" src="assets/012_scene_family_story.png" alt="真实家庭焕新纪录片场景"><span class="tag">IDEA 06 · 信任/到店</span><h4>917 户焕新 ·《我家有面好墙》</h4><p>征集真实家庭记录旧墙到新家全过程，微纪录片 + 海量 UGC，917 南昌品牌日集中发布，沉淀可检索案例库。</p><p class="idea-effect">▶ 家庭故事连载 + 同城话题 + 品牌日接力直播。</p></div>
+    <div class="idea-cell"><img class="idea-thumb" src="assets/013_scene_aigc_ad.png" alt=""><span class="tag">IDEA 07 · 认知</span><h4>AIGC 博主广告植入计划</h4><p>不做空泛 AI 效果演示，改为把嘉宝莉非遗色、团购锁价包、焕新案例植入 AI 创作者日常内容与教程里，让广告长在内容里。</p><p class="idea-effect">▶ AI 博主内容植入 → 评论区 / 置顶文案引导搜抖音团购 → 品牌号二次分发，放大种草效率。</p></div>
+    <div class="idea-cell"><img class="idea-thumb" src="assets/014_scene_trace_live.png" alt="央企工厂溯源直播场景"><span class="tag">IDEA 08 · 信任</span><h4>抖音 × 央企好品牌 · 国民专场</h4><p>把智能工厂、质检实验室、国标报告和品牌讲解，做成一场看得见的央企溯源直播；让用户不是“听品牌说”，而是“亲眼看到怎么生产、怎么检测、怎么交付”。</p><p class="idea-effect">▶ 工厂溯源直播 + 平台资源位 + 品牌专区，直接带动品牌搜索、直播间停留与信任增长。</p></div>
+    <div class="idea-cell"><img class="idea-thumb" src="assets/015_scene_service_day.png" alt="门店试色与量房服务开放日场景"><span class="tag">IDEA 09 · 到店/信任</span><h4>好墙服务开放日：试色 × 量房 × 交付纪实</h4><p>把门店试色、设计师讲解、上门量房、施工过程和完工回访，做成一条能持续直播、持续短视频化的服务纪实内容，让“服务靠谱”也能被用户看见。</p><p class="idea-effect">▶ 到店试色体验 → 量房预约 → 施工跟拍 → 完工案例回流，持续沉淀团购转化素材。</p></div>
+  </div>
+</section>
+
+<section id="sec06" class="tab-pane">
+  <div class="section-head">
+    <div class="left"><div class="section-num">06 · DUAL ENGINE</div><h2 class="title">AIGC × 实拍 / 线下 <em>双轨引擎</em></h2></div>
+    <div class="desc">不押注单一形态：AIGC 重点做博主广告植入、海量内容提效与夜间蓄水；实拍与线下做真实感、信任与体验。落地成交仍在抖音。</div>
+  </div>
+  <div class="pillars">
+    <div class="pillar"><div class="num">TRACK A · 实拍/线下</div><h4>真实感是信任地基</h4><p>匠人造墙纪录片、明星实景大片、城市墙绘快闪、917 真实家庭纪实、工厂溯源、门店好墙体验站。</p></div>
+    <div class="pillar"><div class="num">TRACK B · AIGC</div><h4>广告植入、产能与蓄水拉满</h4><p>AIGC 博主广告植入、AI 爆改大赛、非遗生长大片、好墙官数字人、AI 设计师、素材工厂。</p></div>
+  </div>
+  <div class="theme-card" style="margin-top:18px;padding:20px 24px">
+    <div class="label">AIGC · 注解</div>
+    <p style="color:var(--paper-2);font-size:14px;line-height:1.85;margin-top:8px;max-width:none">AIGC 这页只讲一件事：把嘉宝莉的非遗色、团购权益和焕新案例，自然植入 AI 博主的日常作品与教程里；用户看完内容，在评论区被引导去搜抖音团购，最后由直播间和同城门店承接成交。</p>
+  </div>
+  <div class="pic-grid" style="grid-template-columns:1fr 1fr;margin:18px 0 0">
+    <figure class="pic" style="margin:0"><img src="assets/014_scene_trace_live.png" alt="央企工厂溯源直播场景"><figcaption>央企溯源直播画面：把工厂、质检、品牌讲解变成“看得见的信任”。</figcaption></figure>
+    <figure class="pic" style="margin:0"><img src="assets/013_scene_aigc_ad.png" alt="AIGC 博主广告植入场景"><figcaption>AIGC 广告植入画面：让非遗色、团购权益和焕新案例自然长在内容里。</figcaption></figure>
+  </div>
+  <div class="pillars" style="margin-top:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+    <div class="pillar"><div class="num">怎么做</div><h4>内容里先种草</h4><p>AI 博主先发作品 / 教程，把「四城非遗色 + 焕新前后对比 + 团购锁价包」做成自然出现的内容，不硬广、不生讲。</p></div>
+    <div class="pillar"><div class="num">怎么收口</div><h4>评论区回抖音成交</h4><p>统一评论区口径：去抖音搜嘉宝莉艺术漆 / 进直播间领试色包 / 团购券，再由同城门店量房、到店、核销。</p></div>
+  </div>
+  <div class="matrix">
+    <div class="mx-row mx-head"><div class="mx-cell">AIGC 玩法</div><div class="mx-cell">心智</div><div class="mx-cell">原生工具</div><div class="mx-cell">产出</div></div>
+    <div class="mx-row"><div class="mx-cell"><b>AI 博主广告植入</b></div><div class="mx-cell">认知/转化</div><div class="mx-cell">即梦 + 星图 / 巨量</div><div class="mx-cell">作品软植入 · 评论区收口</div></div>
+    <div class="mx-row"><div class="mx-cell"><b>非遗好墙 AI 爆改赛</b></div><div class="mx-cell">认知/资产</div><div class="mx-cell">即梦 + 话题赛事</div><div class="mx-cell">用户共创 · 样板间案例</div></div>
+    <div class="mx-row"><div class="mx-cell"><b>非遗生长大片</b></div><div class="mx-cell">认知</div><div class="mx-cell">Seedance / Seedream</div><div class="mx-cell">品牌大片 · 城市地标传播</div></div>
+    <div class="mx-row"><div class="mx-cell"><b>好墙官数字人 + AI 搜索</b></div><div class="mx-cell">信任</div><div class="mx-cell">数字人 + 智能体 + AI 搜索</div><div class="mx-cell">标准解释 · 搜索答疑</div></div>
+    <div class="mx-row"><div class="mx-cell"><b>所见即所得试色</b></div><div class="mx-cell">信任/到店</div><div class="mx-cell">图生视频 + 真实色库</div><div class="mx-cell">上墙预览 · 验收对照</div></div>
+    <div class="mx-row"><div class="mx-cell"><b>AI 好墙设计师</b></div><div class="mx-cell">到店</div><div class="mx-cell">豆包/即梦 + 小程序</div><div class="mx-cell">方案报价 · 量房预约</div></div>
+    <div class="mx-row"><div class="mx-cell"><b>素材工厂 + 数字人直播</b></div><div class="mx-cell">到店/提效</div><div class="mx-cell">巨量引擎 + 数字人分身</div><div class="mx-cell">千面素材 · 全天候直播</div></div>
+  </div>
+</section>
+
+
+</div>
+
+<footer>
+  <div class="brand">CARPOLY × 城市好墙计划</div>
+  <div class="desc">嘉宝莉艺术漆 2027 创意整合营销提案 · 抖音主阵地交易闭环 · 对外请核查脱敏并走对客 PR 审核</div>
+  <div class="links">
+    <a href="https://bytedance.larkoffice.com/docx/Ad5GdhvBeofbHUxzFmpcZgaLnsb" target="_blank">完整飞书文档</a>
+    <span>·</span>
+    <a href="#sec00">回到顶部</a>
+  </div>
+</footer>
+
+<script>
+  // Tab switching
+  const buttons = document.querySelectorAll('.tab-btn');
+  const panes = document.querySelectorAll('.tab-pane');
+  function activate(tabId){
+    buttons.forEach(b=>b.classList.toggle('active', b.dataset.tab===tabId));
+    panes.forEach(p=>p.classList.toggle('active', p.id===tabId));
+    // scroll to top of content area smoothly
+    const tabsEl = document.querySelector('.tabs');
+    if(tabsEl){
+      const top = tabsEl.getBoundingClientRect().top + window.scrollY;
+      window.scrollTo({top, behavior:'smooth'});
+    }
+    // animate budget bars
+    setTimeout(()=>{
+      document.querySelectorAll('.tab-pane.active .bg-fill').forEach(b=>{
+        b.style.width = b.getAttribute('data-w')+'%';
+      });
+    },150);
+  }
+  buttons.forEach(b=>b.addEventListener('click',()=>activate(b.dataset.tab)));
+
+  // Initial budget animation
+  window.addEventListener('DOMContentLoaded',()=>{
+    setTimeout(()=>{
+      document.querySelectorAll('.bg-fill').forEach(b=>{
+        b.style.width = b.getAttribute('data-w')+'%';
+      });
+    },300);
+  });
+</script>
+
+
+</body></html>
