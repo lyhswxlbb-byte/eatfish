@@ -1,0 +1,15 @@
+{
+  "periodStart": "2026-11-09",
+  "periodEnd": "2026-12-08",
+  "updatedAt": "2026-12-09 00:55:03",
+  "total": 353,
+  "brand": 177,
+  "whiteLabel": 176,
+  "covers": {
+    "mirrored": 353,
+    "source-missing": 0,
+    "download-failed": 0
+  },
+  "originalMissing": 3,
+  "recovered": 3
+}
